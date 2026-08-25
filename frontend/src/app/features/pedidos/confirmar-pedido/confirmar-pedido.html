@@ -1,1 +1,11 @@
-<p>confirmar-pedido works!</p>
+<div class="confirmacion-container">
+  <div class="confirmacion-card">
+    <span class="icono-exito">✅</span>
+    <h2>¡Pedido confirmado!</h2>
+    @if (idPedido()) {
+      <p>Tu número de pedido es <strong>#{{ idPedido() }}</strong>.</p>
+    }
+    <p class="subtexto-confirmacion">Te contactaremos para coordinar la entrega y, si aplica, la visita de instalación.</p>
+    <a routerLink="/catalogo" class="btn-volver">Seguir comprando</a>
+  </div>
+</div>

@@ -28,6 +28,23 @@
       <div class="fila-resumen total"><span>Total:</span> <span>${{ carritoService.total().toFixed(2) }}</span></div>
     </div>
 
-    <button class="btn-checkout">Continuar con la Compra</button>
+    @if (mostrarFormInstalacion()) {
+      <div class="form-instalacion-inline">
+        <h4>Datos para la instalación</h4>
+        <label>Dirección</label>
+        <input type="text" class="input-field" [(ngModel)]="direccionInstalacion" name="direccion" placeholder="Ej. Av. Ilalo y Bosques, San Rafael">
+
+        <label>Fecha preferida</label>
+        <input type="date" class="input-field" [(ngModel)]="fechaInstalacion" name="fecha">
+      </div>
+    }
+
+    @if (error()) {
+      <p class="mensaje-error-carrito">{{ error() }}</p>
+    }
+
+    <button class="btn-checkout" (click)="continuarCompra()" [disabled]="procesando()">
+      {{ procesando() ? 'Procesando...' : (mostrarFormInstalacion() ? 'Confirmar Pedido' : 'Continuar con la Compra') }}
+    </button>
   }
 </aside>

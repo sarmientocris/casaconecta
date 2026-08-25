@@ -4,6 +4,7 @@
   border-radius: var(--radio-borde);
   box-shadow: var(--sombra-suave);
   max-width: 480px;
+  margin: 3rem auto;
   font-family: var(--font-texto);
 }
 .form-instalacion h3 {

@@ -1,0 +1,37 @@
+.confirmacion-container {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 1rem;
+}
+.confirmacion-card {
+  background: var(--color-superficie);
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra-suave);
+  padding: 3rem 2rem;
+  text-align: center;
+  max-width: 420px;
+}
+.icono-exito {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+.confirmacion-card h2 {
+  color: var(--color-primario);
+  margin-bottom: 0.5rem;
+}
+.subtexto-confirmacion {
+  color: var(--color-texto-secundario);
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+.btn-volver {
+  display: inline-block;
+  background: var(--color-secundario);
+  color: white;
+  padding: 0.8rem 1.8rem;
+  border-radius: var(--radio-borde-sm);
+  text-decoration: none;
+  font-weight: 700;
+  font-family: var(--font-titulos);
+}
