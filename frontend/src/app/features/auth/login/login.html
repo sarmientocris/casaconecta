@@ -1,0 +1,21 @@
+<div class="auth-container">
+  <form class="form-auth" (ngSubmit)="onSubmit()">
+    <h3>Iniciar Sesión</h3>
+
+    @if (error()) {
+      <p class="mensaje-error">{{ error() }}</p>
+    }
+
+    <label>Correo electrónico</label>
+    <input type="email" class="input-field" [(ngModel)]="correo" name="correo" required>
+
+    <label>Contraseña</label>
+    <input type="password" class="input-field" [(ngModel)]="contrasena" name="contrasena" required>
+
+    <button type="submit" class="btn-auth" [disabled]="cargando()">
+      {{ cargando() ? 'Ingresando...' : 'Iniciar Sesión' }}
+    </button>
+
+    <p class="link-secundario">¿No tienes cuenta? <a routerLink="/registro">Regístrate aquí</a></p>
+  </form>
+</div>

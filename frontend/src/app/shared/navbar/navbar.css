@@ -1,0 +1,96 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--color-superficie);
+  border-bottom: 1px solid var(--color-borde);
+  font-family: var(--font-texto);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.logo-texto {
+  font-family: var(--font-titulos);
+  font-size: 1.4rem;
+  color: var(--color-primario);
+}
+.logo-texto b { color: var(--color-secundario); }
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--color-texto-secundario);
+  font-weight: 500;
+}
+.nav-links a.active {
+  color: var(--color-primario);
+  font-weight: 700;
+}
+
+.nav-acciones {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.zona-tag {
+  font-size: 0.85rem;
+  background-color: rgba(224, 122, 95, 0.1);
+  color: var(--color-secundario);
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.btn-carrito {
+  position: relative;
+  background: var(--color-primario);
+  color: white;
+  border: none;
+  border-radius: var(--radio-borde-sm);
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: var(--color-secundario);
+  color: white;
+  font-size: 0.7rem;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.usuario-saludo {
+  font-size: 0.9rem;
+  color: var(--color-texto-principal);
+  font-weight: 600;
+}
+.btn-salir {
+  background: transparent;
+  border: 1px solid var(--color-borde);
+  color: var(--color-texto-secundario);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radio-borde-sm);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.btn-salir:hover { border-color: var(--color-error); color: var(--color-error); }
+.link-auth {
+  text-decoration: none;
+  color: var(--color-primario);
+  font-weight: 600;
+  font-size: 0.9rem;
+}

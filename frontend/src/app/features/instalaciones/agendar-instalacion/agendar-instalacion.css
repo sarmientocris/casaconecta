@@ -1,0 +1,40 @@
+.form-instalacion {
+  background: var(--color-superficie);
+  padding: 2rem;
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra-suave);
+  max-width: 480px;
+  font-family: var(--font-texto);
+}
+.form-instalacion h3 {
+  margin-top: 0;
+  color: var(--color-primario);
+}
+.form-instalacion label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-texto-principal);
+}
+.input-field {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.4rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-borde-sm);
+  font-family: var(--font-texto);
+}
+.btn-agendar {
+  width: 100%;
+  background: var(--color-primario);
+  color: white;
+  padding: 0.9rem;
+  border: none;
+  border-radius: var(--radio-borde-sm);
+  font-weight: 700;
+  font-family: var(--font-titulos);
+  cursor: pointer;
+  transition: var(--transicion);
+}
+.btn-agendar:hover { background-color: var(--color-primario-hover); }

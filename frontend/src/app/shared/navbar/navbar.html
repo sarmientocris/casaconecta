@@ -1,0 +1,27 @@
+<header class="navbar">
+  <a routerLink="/" class="logo">
+    <span class="logo-texto">Casa<b>Conecta</b></span>
+  </a>
+
+  <nav class="nav-links">
+    <a routerLink="/catalogo" class="active">Catálogo</a>
+    <a routerLink="/instalaciones">Servicio de Instalación</a>
+  </nav>
+
+  <div class="nav-acciones">
+    <span class="zona-tag">📍 Cobertura: V. de los Chillos</span>
+
+    @if (authService.estaLogueado()) {
+      <span class="usuario-saludo">Hola, {{ authService.usuarioActual()?.nombre }}</span>
+      <button class="btn-salir" (click)="cerrarSesion()">Salir</button>
+    } @else {
+      <a routerLink="/login" class="link-auth">Iniciar Sesión</a>
+    }
+
+    <button class="btn-carrito" routerLink="/carrito">
+  🛒 @if (carritoService.cantidadTotal() > 0) {
+    <span class="badge">{{ carritoService.cantidadTotal() }}</span>
+  }
+</button>
+  </div>
+</header>

@@ -1,0 +1,53 @@
+/* frontend/src/styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Work+Sans:wght@400;500;600&display=swap');
+
+:root {
+  /* Paleta de Colores Principal */
+  --color-primario: #0E4A45;
+  --color-primario-hover: #09332F;
+  --color-secundario: #E07A5F;
+  --color-secundario-hover: #C86349;
+  --color-acento: #F4A261;
+
+  /* Fondos y Neutros */
+  --color-fondo: #F8F9FA;
+  --color-superficie: #FFFFFF;
+  --color-texto-principal: #1E293B;
+  --color-texto-secundario: #64748B;
+  --color-borde: #E2E8F0;
+
+  /* Estados del Sistema */
+  --color-exito: #2E7D32;
+  --color-error: #D32F2F;
+  --color-advertencia: #ED6C02;
+  --color-info: #0288D1;
+
+  /* Tipografías */
+  --font-titulos: 'Plus Jakarta Sans', sans-serif;
+  --font-texto: 'Work Sans', sans-serif;
+
+  /* Geometría y Sombras */
+  --radio-borde-sm: 8px;
+  --radio-borde: 14px;
+  --radio-borde-lg: 24px;
+  --sombra-suave: 0 4px 20px -2px rgba(14, 74, 69, 0.06);
+  --sombra-tarjeta: 0 10px 25px -5px rgba(30, 41, 59, 0.08);
+  --sombra-widget: 0 12px 32px 0 rgba(14, 74, 69, 0.18);
+
+  --transicion: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-texto);
+  background-color: var(--color-fondo);
+  color: var(--color-texto-principal);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-titulos);
+}

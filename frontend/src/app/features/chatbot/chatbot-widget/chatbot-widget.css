@@ -1,0 +1,63 @@
+.chatbot-widget {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 350px;
+  background: var(--color-superficie);
+  border-radius: var(--radio-borde-lg);
+  box-shadow: var(--sombra-widget);
+  border: 1px solid var(--color-borde);
+  overflow: hidden;
+  z-index: 100;
+}
+.chat-header {
+  background: var(--color-primario);
+  color: white;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+}
+.asistente-info {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.avatar { font-size: 1.4rem; }
+.estado-voz { font-size: 0.75rem; display: block; opacity: 0.85; }
+
+.chat-cuerpo {
+  padding: 1rem;
+  max-height: 220px;
+  overflow-y: auto;
+}
+.mensaje.bot {
+  background: var(--color-fondo);
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radio-borde-sm);
+  font-size: 0.9rem;
+  color: var(--color-texto-principal);
+}
+
+.chat-input-area {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.8rem;
+  border-top: 1px solid var(--color-borde);
+}
+.chat-input-area input {
+  flex: 1;
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-borde-sm);
+  padding: 0.5rem 0.7rem;
+  font-family: var(--font-texto);
+}
+.btn-mic {
+  background: var(--color-secundario);
+  color: white;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radio-borde-sm);
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: nowrap;
+}

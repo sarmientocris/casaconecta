@@ -1,0 +1,30 @@
+<div class="auth-container">
+  <form class="form-auth" (ngSubmit)="onSubmit()">
+    <h3>Crear Cuenta</h3>
+
+    @if (error()) {
+      <p class="mensaje-error">{{ error() }}</p>
+    }
+
+    <label>Nombre completo</label>
+    <input type="text" class="input-field" [(ngModel)]="nombre" name="nombre" required>
+
+    <label>Correo electrónico</label>
+    <input type="email" class="input-field" [(ngModel)]="correo" name="correo" required>
+
+    <label>Contraseña</label>
+    <input type="password" class="input-field" [(ngModel)]="contrasena" name="contrasena" required>
+
+    <label>Dirección (opcional)</label>
+    <input type="text" class="input-field" [(ngModel)]="direccion" name="direccion">
+
+    <label>Teléfono (opcional)</label>
+    <input type="tel" class="input-field" [(ngModel)]="telefono" name="telefono">
+
+    <button type="submit" class="btn-auth" [disabled]="cargando()">
+      {{ cargando() ? 'Creando cuenta...' : 'Crear Cuenta' }}
+    </button>
+
+    <p class="link-secundario">¿Ya tienes cuenta? <a routerLink="/login">Inicia sesión</a></p>
+  </form>
+</div>

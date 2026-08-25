@@ -1,0 +1,33 @@
+<aside class="panel-carrito">
+  <h2>Tu Carrito de Compras</h2>
+
+  @if (carritoService.items().length === 0) {
+    <p class="carrito-vacio">Tu carrito está vacío. <a routerLink="/catalogo">Ver catálogo</a></p>
+  } @else {
+    @for (item of carritoService.items(); track item.producto.id_producto) {
+      <div class="item-carrito">
+        <div>
+          <h4>{{ item.producto.nombre }}</h4>
+          @if (item.requiereInstalacion) {
+            <p class="subtexto">+ Instalación a domicilio incluida</p>
+          }
+          <div class="controles-cantidad">
+            <button (click)="disminuir(item.producto.id_producto, item.cantidad)">−</button>
+            <span>{{ item.cantidad }}</span>
+            <button (click)="aumentar(item.producto.id_producto, item.cantidad)">+</button>
+            <button class="btn-quitar" (click)="quitar(item.producto.id_producto)">Quitar</button>
+          </div>
+        </div>
+        <span class="item-precio">${{ (item.cantidad * item.producto.precio).toFixed(2) }}</span>
+      </div>
+    }
+
+    <div class="carrito-resumen">
+      <div class="fila-resumen"><span>Subtotal:</span> <span>${{ carritoService.subtotal().toFixed(2) }}</span></div>
+      <div class="fila-resumen"><span>Instalación técnica:</span> <span>${{ carritoService.totalInstalacion().toFixed(2) }}</span></div>
+      <div class="fila-resumen total"><span>Total:</span> <span>${{ carritoService.total().toFixed(2) }}</span></div>
+    </div>
+
+    <button class="btn-checkout">Continuar con la Compra</button>
+  }
+</aside>

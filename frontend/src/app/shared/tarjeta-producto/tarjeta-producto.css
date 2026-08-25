@@ -1,0 +1,90 @@
+.tarjeta-producto {
+  background: var(--color-superficie);
+  border-radius: var(--radio-borde);
+  box-shadow: var(--sombra-suave);
+  border: 1px solid var(--color-borde);
+  overflow: hidden;
+  transition: var(--transicion);
+  position: relative;
+}
+.tarjeta-producto:hover {
+  box-shadow: var(--sombra-tarjeta);
+  transform: translateY(-4px);
+}
+.badge-instalacion {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--color-primario);
+  color: white;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+  z-index: 1;
+}
+.producto-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.producto-contenido {
+  padding: 1.2rem;
+}
+.categoria {
+  font-size: 0.75rem;
+  color: var(--color-texto-secundario);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.producto-titulo {
+  margin: 0.3rem 0;
+  font-size: 1.05rem;
+  color: var(--color-texto-principal);
+}
+.producto-desc {
+  font-size: 0.85rem;
+  color: var(--color-texto-secundario);
+  margin-bottom: 0.8rem;
+}
+.precio-block {
+  margin-bottom: 1rem;
+}
+.precio {
+  font-family: var(--font-titulos);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-primario);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+.check-instalacion {
+  font-size: 0.8rem;
+  color: var(--color-texto-secundario);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.btn-agregar {
+  width: 100%;
+  background-color: var(--color-secundario);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: var(--radio-borde-sm);
+  font-family: var(--font-titulos);
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transicion);
+}
+.btn-agregar:hover { background-color: var(--color-secundario-hover); }
+
+
+.producto-img-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-fondo);
+  color: var(--color-texto-secundario);
+  font-size: 0.85rem;
+}

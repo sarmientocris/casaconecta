@@ -1,0 +1,13 @@
+<div class="grid-catalogo">
+  @if (cargando()) {
+    <p>Cargando productos...</p>
+  } @else if (huboError()) {
+    <p>No se pudo conectar con el servidor. Verifica que el backend esté corriendo.</p>
+  } @else {
+    @for (producto of productos(); track producto.id_producto) {
+      <app-tarjeta-producto [producto]="producto"></app-tarjeta-producto>
+    } @empty {
+      <p>No hay productos disponibles todavía.</p>
+    }
+  }
+</div>

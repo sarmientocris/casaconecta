@@ -1,0 +1,28 @@
+<article class="tarjeta-producto">
+  @if (producto.requiere_instalacion_disponible) {
+    <div class="badge-instalacion">🛠️ Instalación disponible</div>
+  }
+  @if (producto.imagen_url) {
+    <img [src]="producto.imagen_url" [alt]="producto.nombre" class="producto-img">
+  } @else {
+    <div class="producto-img producto-img-placeholder">Sin imagen</div>
+  }
+
+  <div class="producto-contenido">
+    <span class="categoria">{{ producto.categoria }}</span>
+    <h3 class="producto-titulo">{{ producto.nombre }}</h3>
+    <p class="producto-desc">{{ producto.descripcion }}</p>
+
+    <div class="precio-block">
+      <span class="precio">${{ producto.precio }}</span>
+      @if (producto.requiere_instalacion_disponible) {
+        <label class="check-instalacion">
+          <input type="checkbox" [(ngModel)]="incluirInstalacion" name="instalacion-{{ producto.id_producto }}">
+          Incluir instalación en casa (+$15)
+        </label>
+      }
+    </div>
+
+    <button class="btn-agregar" (click)="agregarAlCarrito()">Agregar al Carrito</button>
+  </div>
+</article>
